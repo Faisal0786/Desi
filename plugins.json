@@ -43,14 +43,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeDubHindi.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "AnimeDubHindi",
         "internalName": "AnimeDubHindi",
         "authors": [
             "Faisal"
         ],
         "description": "Hindi Dubbed Anime & Donghua Provider",
-        "fileSize": 39679,
+        "fileSize": 40166,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -60,7 +60,7 @@
         ],
         "iconUrl": "https://www.animedubhindi.link/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-73dbaba9f96ab2900b7ce9afae8246812ea993087573d4262205f26efeaa15b5"
+        "fileHash": "sha256-7c94cd6ad74a7b65d87e3a9dc6e5d0b4c9fb50cfb83212daf3f6d82db8ab1368"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeGG.cs3",
@@ -505,14 +505,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "TamilBlaster",
         "internalName": "TamilBlaster",
         "authors": [
             "Faisal"
         ],
         "description": "TamilBlasters Provider for Tamil, Telugu, Malayalam, Kannada, Hindi & Multi-Audio Movies and Web Series.",
-        "fileSize": 34673,
+        "fileSize": 39373,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "ta",
         "tvTypes": [
@@ -521,7 +521,7 @@
         ],
         "iconUrl": "https://www.1tamilblasters.shop/wp-content/uploads/2024/12/cropped-TBLFavi-1-192x192.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d86d6e47e50b74673e789b50a77498f89ce18db2ecb9f42fc874379c863e3acf"
+        "fileHash": "sha256-752af755100b85d587819683cb9c12362e62bc43624bd0770cccbd2e29c95565"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
