@@ -257,6 +257,28 @@
         "fileHash": "sha256-d58d4b7d96487d70a7d57c83dbd6a89e3c1ac27e639cbab61905035aa11f0c48"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/JustAnime.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "JustAnime",
+        "internalName": "JustAnime",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "Watch Sub & Dub Anime in HD from JustAnime",
+        "fileSize": 37157,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://justanime.to/icon-192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-069da9302cd92bbfd7b81c87eb1a852194ecbae992c2a3ce2182ec82c1511533"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
         "status": 1,
         "version": 4,
@@ -466,7 +488,7 @@
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1406307,
+        "fileSize": 1406184,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -478,7 +500,28 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-3a26d365c95d759778f9f19195e16d9711f3d9c8e1278d974ff22c1c74a93554"
+        "fileHash": "sha256-fdd04a50b18397824eacc72a4b5a59e351e16b0738e52103d4695635317023fe"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "TamilBlaster",
+        "internalName": "TamilBlaster",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "TamilBlasters Provider for Tamil, Telugu, Malayalam, Kannada, Hindi & Multi-Audio Movies and Web Series.",
+        "fileSize": 34673,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "ta",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.1tamilblasters.shop/wp-content/uploads/2024/12/cropped-TBLFavi-1-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-d86d6e47e50b74673e789b50a77498f89ce18db2ecb9f42fc874379c863e3acf"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilToon.cs3",
