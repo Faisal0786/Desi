@@ -665,7 +665,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz4k: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
-        "fileSize": 72697,
+        "fileSize": 71677,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -674,6 +674,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz4k.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-95a051dc623f5f78ec2827f6b183843dd981098341c48fe04c1dc9d407e75288"
+        "fileHash": "sha256-db6fde8de8f049fdf10b3020f704e03d8ad24cea87b35e9dca015981a1b30c36"
     }
 ]
