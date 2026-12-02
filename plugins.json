@@ -594,14 +594,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The Movie Flix.cs3",
         "status": 1,
-        "version": 29,
+        "version": 30,
         "name": "The Movie Flix",
         "internalName": "The Movie Flix",
         "authors": [
             "Faisal"
         ],
         "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
-        "fileSize": 58313,
+        "fileSize": 60319,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -611,7 +611,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/tmf.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d0fb05cf24fd346388a1eccb5479a43c64f8204dddde8c5bdfcc1ec24da978af"
+        "fileHash": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonPlay.cs3",
@@ -689,7 +689,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 85047,
+        "fileSize": 83640,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -698,7 +698,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-02de43b314005f111cc56b254ee54be88c734f0396f7c3b75ea39594b0482528"
+        "fileHash": "sha256-2fbe2ca63973230aa70afad7bbeba14c7b91c69b96af2dc34256117bdc47c033"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
