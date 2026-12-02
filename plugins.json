@@ -94,7 +94,7 @@
             "Faisal"
         ],
         "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
-        "fileSize": 37384,
+        "fileSize": 61277,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -104,7 +104,7 @@
         ],
         "iconUrl": "",
         "apiVersion": 1,
-        "fileHash": "sha256-3596cbc9910eed0b72434869b0d488f3cc1cbd9c138cca3c943ef34cc4b00186"
+        "fileHash": "sha256-e1db6a8a59f509ad0b04e490cf6857ac2cd9abb94ce8fbd291431422e92eac95"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
