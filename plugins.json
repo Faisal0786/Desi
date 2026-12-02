@@ -85,6 +85,28 @@
         "fileHash": "sha256-4cec4d806767849ec93e54b9c6070e273362d9d49f6134658ac8b45030381603"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AnimePlay",
+        "internalName": "AnimePlay",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
+        "fileSize": 37384,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "",
+        "apiVersion": 1,
+        "fileHash": "sha256-3596cbc9910eed0b72434869b0d488f3cc1cbd9c138cca3c943ef34cc4b00186"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
         "status": 1,
         "version": 2,
@@ -299,6 +321,29 @@
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
         "apiVersion": 1,
         "fileHash": "sha256-0f240d8180f144d8a9354cc1ea1ae1ed341e62138d9c0b65ce1c888d82167729"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "MkvBase",
+        "internalName": "MkvBase",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "",
+        "fileSize": 46150,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
+        "iconUrl": "",
+        "apiVersion": 1,
+        "fileHash": "sha256-fb2e49640e9b7579e1b05fe3ad4a2656e1fc96221dd9783e5b48d6d461ad900f"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MovieBox.cs3",
@@ -644,7 +689,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 81622,
+        "fileSize": 81179,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -653,7 +698,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-56fa1f7bf3bdc11c82fd33f047244267a89c134e6d234c69dab58a1dff2edc6b"
+        "fileHash": "sha256-df10d680a4d79f1f2c0595dbc13343a02794b4bcbb5b737fb513f6f6bed88d6a"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
