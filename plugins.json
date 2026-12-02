@@ -87,14 +87,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "AnimePlay",
         "internalName": "AnimePlay",
         "authors": [
             "Faisal"
         ],
         "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
-        "fileSize": 61277,
+        "fileSize": 88068,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -102,9 +102,9 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "",
+        "iconUrl": "https://dub.animeplay.icu/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-e1db6a8a59f509ad0b04e490cf6857ac2cd9abb94ce8fbd291431422e92eac95"
+        "fileHash": "sha256-55754d81e6d19003d2125d8428842d9c3935fc415abac3addc137dc903152ecb"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
@@ -332,7 +332,7 @@
             "Faisal"
         ],
         "description": "",
-        "fileSize": 46150,
+        "fileSize": 48313,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "en",
         "tvTypes": [
@@ -343,7 +343,7 @@
         ],
         "iconUrl": "",
         "apiVersion": 1,
-        "fileHash": "sha256-fb2e49640e9b7579e1b05fe3ad4a2656e1fc96221dd9783e5b48d6d461ad900f"
+        "fileHash": "sha256-e6cc94ae412045ed526d05289eafa6e263a9046fadd0606b82c66ecd42091450"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MovieBox.cs3",
@@ -689,7 +689,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 81179,
+        "fileSize": 85047,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -698,7 +698,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-df10d680a4d79f1f2c0595dbc13343a02794b4bcbb5b737fb513f6f6bed88d6a"
+        "fileHash": "sha256-02de43b314005f111cc56b254ee54be88c734f0396f7c3b75ea39594b0482528"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
