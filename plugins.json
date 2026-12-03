@@ -238,14 +238,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "FloxAnimeIndia",
         "internalName": "FloxAnimeIndia",
         "authors": [
             "Faisal"
         ],
         "description": "FloxAnimeIndia-Watch Anime in Hindi, English & Japanese",
-        "fileSize": 24695,
+        "fileSize": 25264,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://floxanimeindia.in.net/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-877555b108208e22b0128830d8c1bb684db588ddbc3c87c33dc2546b85c543e9"
+        "fileHash": "sha256-5cb580f9e90c361d1c51d8e404e3b8278357eee1d9fd7aa567c778ad85727b48"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Hdhub4u.cs3",
