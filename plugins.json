@@ -87,14 +87,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "AnimePlay",
         "internalName": "AnimePlay",
         "authors": [
             "Faisal"
         ],
         "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
-        "fileSize": 88068,
+        "fileSize": 90736,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -104,7 +104,7 @@
         ],
         "iconUrl": "https://dub.animeplay.icu/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-55754d81e6d19003d2125d8428842d9c3935fc415abac3addc137dc903152ecb"
+        "fileHash": "sha256-d4f367e86f9bb1371ef74cedb81d85035b783e8ef2662d44ca4dd2188e7d74ed"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
