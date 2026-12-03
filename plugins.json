@@ -245,7 +245,7 @@
             "Faisal"
         ],
         "description": "FloxAnimeIndia-Watch Anime in Hindi, English & Japanese",
-        "fileSize": 25348,
+        "fileSize": 24291,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://floxanimeindia.in.net/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-59f924e354c2ae1bc56b4acb64d287ae177a521c5d46c041b2bcf607edd7ee50"
+        "fileHash": "sha256-3edbb8d4baf55ff03563900886da48f143f12de390eeffba9eeacb64ee7cf567"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Hdhub4u.cs3",
