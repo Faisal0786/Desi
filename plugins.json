@@ -333,7 +333,7 @@
             "Faisal"
         ],
         "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K \u2013 Formerly Khatrimaza.",
-        "fileSize": 32425,
+        "fileSize": 42614,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -343,7 +343,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0f240d8180f144d8a9354cc1ea1ae1ed341e62138d9c0b65ce1c888d82167729"
+        "fileHash": "sha256-a426a637938ff424816d15cdacabe44258f2be4db03aaa7f00f23835fa0b4b48"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
