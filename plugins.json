@@ -533,7 +533,7 @@
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1418932,
+        "fileSize": 1419826,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -545,7 +545,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-6638f3e890ab7b55c75f0201a0e0503688259a46015bb710cd06478cedf38ec2"
+        "fileHash": "sha256-68976e2100ab2c041ef83979ebc456c9c3619c311918f35395353d67d5d01aa5"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
@@ -689,7 +689,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 83640,
+        "fileSize": 83333,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -698,7 +698,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-2fbe2ca63973230aa70afad7bbeba14c7b91c69b96af2dc34256117bdc47c033"
+        "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
@@ -710,7 +710,7 @@
             "Faisal"
         ],
         "description": "ZeeFliz4k: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
-        "fileSize": 72222,
+        "fileSize": 72236,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -719,6 +719,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz4k.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-fb544ef6097f21f69becea1922209443ed9f6a4b3b9cbe61d0525b99146ec585"
+        "fileHash": "sha256-d7d600dfc2a7ea05a2c3fa75323c84dfb1065948408ed449acf8565c7eeb35fc"
     }
 ]
