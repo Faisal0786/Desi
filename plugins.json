@@ -326,14 +326,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "KmMovies",
         "internalName": "KmMovies",
         "authors": [
             "Faisal"
         ],
         "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K \u2013 Formerly Khatrimaza.",
-        "fileSize": 76990,
+        "fileSize": 68701,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -343,7 +343,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
         "apiVersion": 1,
-        "fileHash": "sha256-91b4ab8408d699d13bc4b4a12d89e3e48bb3eaf91eca3c3ef52d1394274d9e33"
+        "fileHash": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MkvBase.cs3",
