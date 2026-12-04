@@ -280,6 +280,27 @@
         "fileHash": "sha256-010391cc9c347a8b1cbea144fc39a6952fed2bbd264f0e50b36e8a3198d0cc6b"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/India4Movies.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "India4Movies",
+        "internalName": "India4Movies",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "India4Movies: Download & Stream Latest Bollywood, Hollywood Hindi Dubbed, South Indian Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K.",
+        "fileSize": 17805,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/india4movies.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-86f281a7269491bc22404ee60b801f8d53992ad6666a55edb3c044fe9218a666"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Joya9.cs3",
         "status": 1,
         "version": 3,
