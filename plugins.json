@@ -577,7 +577,7 @@
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1590041,
+        "fileSize": 1588723,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -589,7 +589,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-cbf84454f39d33ec0a3dfce866d05430121bf9c29aeae679c5ae0be9489b8dc2"
+        "fileHash": "sha256-d69a1910878feaf518ab505b875275ae9ec49edf650f0a18939dc63439377d66"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
