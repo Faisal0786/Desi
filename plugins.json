@@ -509,7 +509,7 @@
             "Faisal"
         ],
         "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
-        "fileSize": 101086,
+        "fileSize": 113982,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -518,7 +518,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/2504929.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d209044a1d1b66dcca582896f0847fe6cd890398531eded33b17d9a67896d5ef"
+        "fileHash": "sha256-4f3e58a97d2e08de400ec73d82c6f6685cf0970bc3f7770a64a4ad0dc94b22d0"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
@@ -577,7 +577,7 @@
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1588723,
+        "fileSize": 1590343,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -589,7 +589,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-d69a1910878feaf518ab505b875275ae9ec49edf650f0a18939dc63439377d66"
+        "fileHash": "sha256-dc782cf718f82dbb08090a83a0aef0e52b5c625c2d455e66b24893e16d844bea"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
