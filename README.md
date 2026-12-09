@@ -1,88 +1,79 @@
 <div align="center">
 
-# 🇮🇳 Desi Extensions & StreamHub One Repository 🎬
+# 🇮🇳 Desi Extensions & StreamHub One 🎬
 
-![Version](https://img.shields.io/badge/Version-v91-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-Hindi%20%7C%20English%20%7C%20Regional-orange?style=for-the-badge)
+### *Hindi Dubbed • Bollywood • Anime • Cartoons • Asian Dramas*
 
-**The Ultimate Non-Stop Solution for Streaming Movies, TV Series, Anime, & Asian Dramas.**
-Specially curated for the Desi audience! 🍿
+<br>
+
+[![Version](https://img.shields.io/badge/Version-v91-2563EB?style=for-the-badge&logo=android&logoColor=white)](#)
+[![Status](https://img.shields.io/badge/Status-Active-16A34A?style=for-the-badge)](#)
+[![Language](https://img.shields.io/badge/Audio-Hindi%20%7C%20English%20%7C%20Regional-EA580C?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-GPL-DC2626?style=for-the-badge)](#license)
+
+<br>
+
+**A fast, customizable streaming extension suite built for Indian & global viewers.**
 
 </div>
 
 ---
 
-## 🌟 Introduction
+## ✨ Highlights
 
-Welcome to the **Desi Extensions Repository**! This repository provides a collection of the best and most reliable extensions for your streaming app, focusing heavily on Hindi dubbed content, Bollywood, Anime, and Multi-language media. 
-
-Our flagship provider, **StreamHub One**, is built to give you a seamless streaming experience without the hassle of dead links.
-
----
-
-## 🔥 Flagship Provider: StreamHub One
-
-**StreamHub One** is your all-in-one multilingual provider. 
-- **Author:** Faisal
-- **Version:** 80
-- **Size:** 1.30 MB
-- **Supported Content:** Movies, TvSeries, Anime, AnimeMovie, AsianDrama
-- **Primary Language:** Hindi 🇮🇳
-- **Secondary Language:** English 🇬🇧
-- **Description:** A Multilingual provider and a non-stop solution for streaming all your favorite content in one place.
+| Feature | What It Brings |
+| :--- | :--- |
+| 🎯 **Desi & Anime Library** | Hindi dubbed movies/series, anime, cartoons, and Asian dramas in one place |
+| ⚡ **Smart Engine & Health** | Performance tracking, scan history, adaptive cutoffs, and tunable workers |
+| 🎨 **Live Visual Preview** | Poster titles, ratings, overlays, backdrops, logos, and link styles with live preview |
+| 🧩 **Flexible Catalogs** | Cinemeta, TMDB, and custom Stremio manifests with full category control |
+| 🛡️ **Bypass & Tokens** | Built-in challenge solver for saved cookies plus local token support |
 
 ---
 
-## 🚀 Key Features
+## 🔥 Flagship & Companion Plugins
 
-### 1. Massive "Desi" Extension Library
-Browse through categorized extensions tailored for Indian users:
-- **Movies & TV Series:** Vegamovies, The Movie Flix, SDmovies, MoviesDrive, MoviesHunt, OttSource, NetMovie.
-- **Anime & Cartoons:** TamilToon, AniStream, AnimeDubHindi, AnimeVilla, Anizone.
-- **Asian Dramas:** WatchDrama & more!
+### 🎬 **StreamHub One**
+* **Author:** Faisal • **Version:** `80` • **Size:** `1.30 MB`
+* **Languages:** Hindi 🇮🇳 • English 🇬🇧 • Regional
+* **Supported Types:** `Movies` • `TvSeries` • `Anime` • `AnimeMovie` • `AsianDrama`
+* **Overview:** Flagship all-in-one provider combining multi-catalog browsing, health insights, custom link styling, and fine-grained playback controls.
 
-### 2. 🛡️ Built-in Cloudflare Bypass
-No more annoying CAPTCHAs blocking your streams! The app includes a dedicated Cloudflare Bypass feature:
-- Solve CAPTCHAs once in the built-in web browser for protected sites (like *CinemaCity, AniDao, AnimePahe, NetMirror*).
-- Saved cookies are automatically reused for seamless streaming.
-
-### 3. ⚙️ Advanced Streaming & Download Controls
-Take full control of your playback experience:
-- **Preferred Quality Toggles:** Choose between `4K + 1440p`, `1080p FHD`, `720p HD & Web`, or `480p & Below`.
-- **Hindi Providers Only:** A special toggle to hide English and other providers, showing only Hindi links! 🇮🇳
-- **Download Only Links:** Prefer links that are optimized for downloading.
-- **Concurrent Threads:** Adjust up to 50 concurrent source requests for lightning-fast link scraping.
-
-### 4. 🧩 Stremio Catalog Integration
-Bring the power of Stremio to your app:
-- Add custom `manifest.json` URLs.
-- Choose metadata sources from **Cinemeta, TMDB, or Stremio**.
-- Built-in support for *Streaming Catalogs Plus*, *Anime Kitsu*, and more.
-
-### 5. 🏠 Fully Customizable Home Page
-- **Shuffle Categories:** Randomize your home screen on every build.
-- Drag, drop, rename, or hide categories to make the app truly yours.
+### 🌸 **Cwunchyroll**
+* Dedicated anime companion plugin (toggleable from settings) with multi-source anime metadata and shared visual preferences.
 
 ---
 
-## 🛠️ Configuration & Setup Guide
+## 📦 Included Extensions
 
-### How to use StreamHub One & Desi Extensions:
-1. **Install Extensions:** Navigate to the **Desi Extensions** menu. Browse through the *Movies, TV Series, Anime, or Asian Dramas* tabs and click the download icon next to **StreamHubOne** or any other provider like **Vegamovies**.
-2. **Configure Streaming Quality:** Go to settings > **Streaming & Download**. 
-   - Turn on **Hindi Providers Only** if you strictly want Hindi dubbed/original content.
-   - Set your **Concurrent threads** to around `10-15` for optimal performance without rate-limiting.
-3. **Bypass Cloudflare (If links fail to load):** 
-   - Open the **Cloudflare Bypass** menu.
-   - Click **Open Web** next to sites showing a red `Not Saved` dot.
-   - Complete any verification. Once done, the app will save the cookies and the dot will turn green.
-4. **Setup Catalogs:** Go to the **Catalog** section. Ensure you have a metadata source active (like TMDB or Streaming Catalogs Plus) so that movie posters and details load correctly.
+* **Movies & Series:** `Vegamovies` • `The Movie Flix` • `SDmovies` • `MoviesDrive` • `MoviesHunt` • `OttSource` • `NetMovie`
+* **Anime & Cartoons:** `TamilToon` • `AniStream` • `AnimeDubHindi` • `AnimeVilla` • `Anizone` • `Cwunchyroll`
+* **Asian Dramas:** `WatchDrama` & more
 
+---
+
+## 🛠️ Quick Setup
+
+1. **Install:** Add the repository and install **StreamHub One**, **Cwunchyroll**, or any standalone extension you prefer.
+2. **Tune Playback & Engine:** Open settings to set resolution filters, stream limits, duplicate filtering, workers, and **Hindi Providers Only**.
+3. **Personalize UI:** Customize poster titles, rating badges, poster/logo/backdrop styles, home categories, and link formats with live previews.
+4. **Cloudflare & Tokens:** Use the built-in browser for protected domains when needed and manage tokens locally.
+5. **Track Performance:** Review **Source Health** and **Scan History** anytime to keep things smooth.
+
+---
 
 ## 🤝 Contributing
-Feel free to fork this repository and submit pull requests for new Desi extensions or bug fixes! 
+
+Pull requests, bug reports, and new extension ideas are always welcome. Feel free to fork and contribute!
+
+---
+
+## 📄 License
+
+Licensed under the **GNU General Public License (GPL)**. Check the [`LICENSE`](LICENSE) file in the repository for full details.
+
+---
 
 ## ⚠️ Disclaimer
-*This repository and its extensions scrape links from various websites on the internet. We do not host any media files on our own servers. Please respect local copyright laws.*
-```eof
+
+> *This repository and its extensions only fetch or extract links from third-party sources on the internet. No media files are hosted on this repository or its servers. Please follow your local laws and copyright regulations.*
