@@ -280,6 +280,27 @@
         "fileHash": "sha256-010391cc9c347a8b1cbea144fc39a6952fed2bbd264f0e50b36e8a3198d0cc6b"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/HDPlay4u.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "HDPlay4u",
+        "internalName": "HDPlay4u",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "HDPlay4u: Watch & stream latest Bollywood, Hollywood & South Hindi-dubbed movies and web series",
+        "fileSize": 28772,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/hdplay4u.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-ab93d4af18064ef4b57b4f5b2062bb3a8493c80901f677bd4ccd861a13d9c087"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/India4Movies.cs3",
         "status": 1,
         "version": 1,
