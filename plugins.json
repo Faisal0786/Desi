@@ -1,25 +1,5 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/18+.cs3",
-        "status": 1,
-        "version": 2,
-        "name": "18+",
-        "internalName": "18+",
-        "authors": [
-            "Faisal"
-        ],
-        "description": "Desi Viral Indian Content Provider",
-        "fileSize": 20247,
-        "repositoryUrl": "https://github.com/Faisal0786/Desi",
-        "language": "hi",
-        "tvTypes": [
-            "NSFW"
-        ],
-        "iconUrl": "https://fsi52.com/favicon-32x32.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-bfdf1701f1397e5ebb3865aa5eac43302b7640f75708a98caca31315da7a529f"
-    },
-    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/4khdHub.cs3",
         "status": 1,
         "version": 4,
