@@ -571,14 +571,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 98,
+        "version": 99,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1692145,
+        "fileSize": 1701347,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -590,7 +590,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-46863f9aa59d18c59b7fa998154507d072ce976da3b76cbd7c5e30f336e85782"
+        "fileHash": "sha256-a8bb7f70758d42148f1a5dc2631c3f9cdd3c3e0ec43e7b7ed22180eb31de8449"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
