@@ -2,7 +2,7 @@
 
 # 🇮🇳 Desi Extensions & StreamHub One 🎬
 
-### *Hindi Dubbed • Bollywood • Anime • Cartoons • Asian Dramas*
+### *Hindi & English Dubbed • Bollywood • Anime • Cartoons • Asian Dramas*
 
 <br>
 
