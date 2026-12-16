@@ -566,6 +566,27 @@
         "fileHash": "sha256-c94731ed1cb22ed377d5f40d1ce167c46f1a71b130982041c1d88e27d890335e"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesMod.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "MoviesMod",
+        "internalName": "MoviesMod",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "MoviesMod Plugin Includes TopMovies From UhdMovies Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
+        "fileSize": 55682,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/moviesmod.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-24a72dfda6ca60e4acd4687a6fe1167b60079cd30c436d04fda7612bb9e8548d"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
         "status": 1,
         "version": 1,
