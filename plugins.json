@@ -238,6 +238,49 @@
         "fileHash": "sha256-ceac6f2bead12bf073b5fbcac686628f12386288f5be1dc41e6eec91c1eb589b"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DesireMovies.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DesireMovies",
+        "internalName": "DesireMovies",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "DesireMovies - Hindi Movies & Web Series",
+        "fileSize": 62570,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/desiremovies.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-c94891113d04269503fe0d5b21114ab31296bfe30687d39f8cf4d15ec2d371d7"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DramaCool.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DramaCool",
+        "internalName": "DramaCool",
+        "authors": [
+            "Faisal0786"
+        ],
+        "description": "Dramacool - Asian Dramas, Movies & K-Shows",
+        "fileSize": 35832,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "en",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://dramacool9.com.ro/wp-content/themes/dramacool/favicon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-18ed218157830b4041e32b4cb82c29699685d9d90054f3f4d652de3d241f0119"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
         "status": 1,
         "version": 28,
@@ -712,7 +755,7 @@
             "Faisal"
         ],
         "description": "ToonPlay :- Hindi Dubbed Anime Provider.",
-        "fileSize": 40798,
+        "fileSize": 40796,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -722,7 +765,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/toonplay.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-78b816cb8d380d925395cd85e79340508f1a9dd59362d33806503501b3d982f0"
+        "fileHash": "sha256-9d594b8a0d4480c7b0654b7eaaf40636f3cf0461dbc80b72f4a8da1b6f0d983a"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/vegamovies.cs3",
