@@ -67,14 +67,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimePlay.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "AnimePlay",
         "internalName": "AnimePlay",
         "authors": [
             "Faisal"
         ],
         "description": "Hindi Dubbed Anime from Animeplay/AnimeDekho ",
-        "fileSize": 90736,
+        "fileSize": 95931,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -84,7 +84,7 @@
         ],
         "iconUrl": "https://dub.animeplay.icu/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-d4f367e86f9bb1371ef74cedb81d85035b783e8ef2662d44ca4dd2188e7d74ed"
+        "fileHash": "sha256-115037f72d1e91da3bbc1b306faac4fbb0b5c7fc6c23ee4d36c23cc96b79cd39"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeSky.cs3",
@@ -214,6 +214,28 @@
         "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/cropped-4980085-192x192.png",
         "apiVersion": 1,
         "fileHash": "sha256-ceac6f2bead12bf073b5fbcac686628f12386288f5be1dc41e6eec91c1eb589b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "FilmFly",
+        "internalName": "FilmFly",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "FilmyFly Provider for Bollywood, South Hindi Dubbed, Hollywood Movies & Web Series",
+        "fileSize": 39043,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://img.iwebp.store/images/files/afaa901b76bc48d57a346319423035dd384208.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-bc7a1e6102fb0f15f5216f229a9da0d553fc4f200b5722cc9d9a70cdff2878e9"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FloxAnimeIndia.cs3",
@@ -661,14 +683,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonPlay.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "ToonPlay",
         "internalName": "ToonPlay",
         "authors": [
             "Faisal"
         ],
         "description": "ToonPlay :- Hindi Dubbed Anime Provider.",
-        "fileSize": 27228,
+        "fileSize": 40798,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -678,7 +700,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/toonplay.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-ca3eb99cd3094141ced26ab5f094990a14ad3039fd9d4b8e13f882365092c56b"
+        "fileHash": "sha256-78b816cb8d380d925395cd85e79340508f1a9dd59362d33806503501b3d982f0"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/vegamovies.cs3",
