@@ -30,7 +30,7 @@
             "Faisal"
         ],
         "description": "9xflix Hindi Movies & Web Series",
-        "fileSize": 41679,
+        "fileSize": 41797,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -39,7 +39,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/9xflix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-18cf4cbfaa2f20666ebaa10cbc52d4af500cbedc5c01caca1a2307903a3cc7d7"
+        "fileHash": "sha256-b048bfa130e08f20ac763d9dc52845babf2371a6b81d9b6b63d964ad70a95197"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeDubHindi.cs3",
