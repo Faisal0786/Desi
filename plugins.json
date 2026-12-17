@@ -21,6 +21,27 @@
         "fileHash": "sha256-16a7e29a3ab8d8996c88ff2bd202c9f1fef728ce5147a2a1097ba2142387c83c"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/9xFlix.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "9xFlix",
+        "internalName": "9xFlix",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "9xflix Hindi Movies & Web Series",
+        "fileSize": 41679,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/9xflix.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-18cf4cbfaa2f20666ebaa10cbc52d4af500cbedc5c01caca1a2307903a3cc7d7"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeDubHindi.cs3",
         "status": 1,
         "version": 5,
@@ -699,6 +720,29 @@
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
         "fileHash": "sha256-22e09b687f5d8b586bf88a4dcb110b85b2910d696c19059084997cb713db2516"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "SubDubAnime",
+        "internalName": "SubDubAnime",
+        "authors": [
+            "YourName"
+        ],
+        "description": "SubDubAnime - Hindi Sub & Dub Anime, Movies, Series and Dramas",
+        "fileSize": 23327,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "hi",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.subdubanime.site/favicon.ico?m=1",
+        "apiVersion": 1,
+        "fileHash": "sha256-f5f47e3ab83a32f7a8200cb2a0cac2f46a1aabf6b6385fc5850b1a7e025a5495"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
