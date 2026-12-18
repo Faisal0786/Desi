@@ -23,14 +23,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/9xFlix.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "9xFlix",
         "internalName": "9xFlix",
         "authors": [
             "Faisal"
         ],
         "description": "9xflix Hindi Movies & Web Series",
-        "fileSize": 41797,
+        "fileSize": 54715,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -39,7 +39,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/9xflix.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b048bfa130e08f20ac763d9dc52845babf2371a6b81d9b6b63d964ad70a95197"
+        "fileHash": "sha256-3bf5f43e42e7968e6eb43b6612e077388d7e0a20134921f767a78979040ce774"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AnimeDubHindi.cs3",
@@ -724,14 +724,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "SubDubAnime",
         "internalName": "SubDubAnime",
         "authors": [
-            "YourName"
+            "Faisal"
         ],
         "description": "SubDubAnime - Hindi Sub & Dub Anime, Movies, Series and Dramas",
-        "fileSize": 23941,
+        "fileSize": 24637,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -742,7 +742,7 @@
         ],
         "iconUrl": "https://www.subdubanime.site/favicon.ico?m=1",
         "apiVersion": 1,
-        "fileHash": "sha256-765dad4eddcc1562b585966025ec19cd151f48e103a312f4d0de77ccaf4abf48"
+        "fileHash": "sha256-39c1431bf3ff1225a247c859411551491c379ed65ee58680ed8b30a094c3db76"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
