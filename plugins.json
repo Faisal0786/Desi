@@ -731,7 +731,7 @@
             "YourName"
         ],
         "description": "SubDubAnime - Hindi Sub & Dub Anime, Movies, Series and Dramas",
-        "fileSize": 23327,
+        "fileSize": 23941,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -742,7 +742,7 @@
         ],
         "iconUrl": "https://www.subdubanime.site/favicon.ico?m=1",
         "apiVersion": 1,
-        "fileHash": "sha256-f5f47e3ab83a32f7a8200cb2a0cac2f46a1aabf6b6385fc5850b1a7e025a5495"
+        "fileHash": "sha256-765dad4eddcc1562b585966025ec19cd151f48e103a312f4d0de77ccaf4abf48"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/TamilBlaster.cs3",
