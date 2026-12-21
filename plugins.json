@@ -700,14 +700,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/StreamHubOne.cs3",
         "status": 1,
-        "version": 106,
+        "version": 107,
         "name": "StreamHubOne",
         "internalName": "StreamHubOne",
         "authors": [
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1809206,
+        "fileSize": 1808818,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -719,7 +719,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-f5b2bad1a2df2cf4d24b34c6af996a62a63a13a09e8197f53b986995e7721b2f"
+        "fileHash": "sha256-c490b3b76248ba8c3a6b2fe997560a568d210e28f74968898a54fcc25843767a"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
@@ -835,14 +835,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "ToonWorldForAll",
         "internalName": "ToonWorldForAll",
         "authors": [
             "Faisal"
         ],
         "description": "ToonWorld4All:- Biggest Collection of Dubbed Anime",
-        "fileSize": 89526,
+        "fileSize": 89558,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -852,7 +852,7 @@
         ],
         "iconUrl": "https://toonworld4all.me/wp-content/uploads/2025/08/cropped-Toon-World-New-Logo-Image-Aug-15-2025-12_52_45-AM-192x192.png",
         "apiVersion": 1,
-        "fileHash": "sha256-f2a2a9b96fa8b3170f5d6a89599bddffa607e1dd2315164318c45e48cffadb16"
+        "fileHash": "sha256-a6437ba966e6d040f9ac1fa5a3597e6666cf410f4211e167648bad70f85aa25d"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/vegamovies.cs3",
