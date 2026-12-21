@@ -589,14 +589,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MoviesMod.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "MoviesMod",
         "internalName": "MoviesMod",
         "authors": [
             "Faisal"
         ],
         "description": "MoviesMod Plugin Includes TopMovies From UhdMovies Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 4K \u2014",
-        "fileSize": 55682,
+        "fileSize": 58211,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -605,7 +605,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/moviesmod.png",
         "apiVersion": 1,
-        "fileHash": "sha256-24a72dfda6ca60e4acd4687a6fe1167b60079cd30c436d04fda7612bb9e8548d"
+        "fileHash": "sha256-d2361ce81633e1ae7ac520e933fe5c7efed24996c2cd2ed5cfe9205a3188795e"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/NetMovie.cs3",
@@ -901,14 +901,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz.cs3",
         "status": 1,
-        "version": 2,
+        "version": 3,
         "name": "ZeeFliz",
         "internalName": "ZeeFliz",
         "authors": [
             "Faisal"
         ],
         "description": "ZeeFliz: Download & Stream Latest Bollywood, Hollywood, South Hindi, Hindi Dubbed Movies & Web Series in 480p, 720p, 1080p",
-        "fileSize": 83333,
+        "fileSize": 83547,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -917,7 +917,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/zeefliz.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-023ca5f0780f3fa692a8232ad152ca5ce321c260843c39210039b0ce046cf193"
+        "fileHash": "sha256-8858271d5471b0732d1508dc81064623f85a42ccf0f13316565fd1adec88563f"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ZeeFliz4k.cs3",
