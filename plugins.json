@@ -707,7 +707,7 @@
             "Faisal"
         ],
         "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-        "fileSize": 1825336,
+        "fileSize": 1836336,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -719,7 +719,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/images%20(1).jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-b73796482ad3c6d97d1cf7971f18e358557795fcadf19ab4bece8d3c8a5da461"
+        "fileHash": "sha256-a5fcd042534b9000cb75a5a2841b0aba84f4551a501dc88d97e5a7c47b45f711"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/SubDubAnime.cs3",
