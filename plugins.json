@@ -501,14 +501,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MovieBox.cs3",
         "status": 1,
-        "version": 14,
+        "version": 15,
         "name": "MovieBox",
         "internalName": "MovieBox",
         "authors": [
             "Faisal"
         ],
         "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
-        "fileSize": 127733,
+        "fileSize": 129050,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -518,7 +518,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/IMG-20260920-WA0000.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-a3e06809e89170f12837e216d27fe6730b055010f7469e646aaa56cb49c4b91c"
+        "fileHash": "sha256-895bbae7ff6ed785c5c9b14a312a91a47f5fa61d46e050c09557ae553fe86d32"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/Movies4u.cs3",
