@@ -215,6 +215,28 @@
         "fileHash": "sha256-e98ef8bb334859c698f6484387ab705a154473ba4085fbd0107c8629644531d8"
     },
     {
+        "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AryPlus.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AryPlus",
+        "internalName": "AryPlus",
+        "authors": [
+            "Faisal"
+        ],
+        "description": "ARY PLUS :- Pakistani Urdu Daramas",
+        "fileSize": 65615,
+        "repositoryUrl": "https://github.com/Faisal0786/Desi",
+        "language": "ur",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Live"
+        ],
+        "iconUrl": "https://aryplus.tv/favicon.ico",
+        "apiVersion": 1,
+        "fileHash": "sha256-05fa2bdb10e9dae3a37ae34b2e1af94736655a6f3045f1af0faace4e5883a7b7"
+    },
+    {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
         "status": 1,
         "version": 1,
