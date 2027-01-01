@@ -654,14 +654,14 @@
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/OttSource.cs3",
         "status": 1,
-        "version": 10,
+        "version": 11,
         "name": "OttSource",
         "internalName": "OttSource",
         "authors": [
             "Faisal"
         ],
         "description": "OttSource Plugin Contains - Netflix Hindi, Amazon Prime Video, Disney+,  Jio Hotstar Contents in Multiple Languages",
-        "fileSize": 126316,
+        "fileSize": 131572,
         "repositoryUrl": "https://github.com/Faisal0786/Desi",
         "language": "hi",
         "tvTypes": [
@@ -670,7 +670,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/2504929.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4cd96c86817f69649365b4ecce3d9f7b656eb21dd1a528146c5518484955f0c4"
+        "fileHash": "sha256-81a19a409f7a4d0e7a2b2c2e1d2411c35009dbabd6c4163a87112492420db1f2"
     },
     {
         "url": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ReelFren.cs3",
